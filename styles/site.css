@@ -30,6 +30,17 @@ a {
     }
 }
 
+div.t4 {
+    border: 2px solid #ecaa46;
+    border-radius: 5px;
+    margin: 3px;
+    padding: 5px;
+}
+
+p.videodesc {
+    font-size: 0.5em;
+}
+
 #Topnav {
     a {
         font-size: 1.2em;
@@ -84,25 +95,31 @@ main {
         color: var(--FullLight);
     }
 }
-section.video{
+
+section.video {
     margin: 5px;
     display: grid;
-    grid-template-columns: 2fr 100px 100px 100px 100px;
+    grid-template-columns: 1fr;
     grid-template-rows: 1fr;
 }
+
 section {
-    video{
+    video {
+        width: calc(30cqi - 10px);
+        height: calc(25cqi - 10px);
         float: left;
-        margin: 20px;
-        margin-top: 40px;
-        border: 2px solid var(--FullLight);
     }
+
     background: linear-gradient(#5a8da5, #254750);
     display: flow-root;
 
     h2 {
         background: #5589a1;
     }
+}
+
+.what a {
+    border-block-end: 1px solid #dbc545;
 }
 
 .accentBorder {
@@ -129,9 +146,8 @@ div {
 footer {
     text-align: center;
     background: linear-gradient(#254750, #5a8da5);
-    p {
-        color: var(--FullDark);
-    }
+    position: relative;
+    inset-block-start: 300px;
 }
 
 section img {
@@ -196,6 +212,7 @@ img.second {
         grid-template-rows: none;
         padding: 20px 20px 20px 0px;
     }
+
     .staffborder {
         border-top: 5px solid #1a535c;
         border-bottom: 5px solid #1a535c;
@@ -204,7 +221,8 @@ img.second {
         padding: 20px;
         display: flow-root;
     }
-    .staffborder2{
+
+    .staffborder2 {
         display: block;
     }
 
@@ -241,12 +259,15 @@ img.second {
             border-block: 2px solid var(--BackgroundGrey);
         }
     }
-    footer{
+
+    footer {
         background: linear-gradient(#254750, #5a8da5);
-        a{
+
+        a {
             color: white;
         }
     }
+
     nav.Botnav {
         text-align: left;
         color: var(--FullDark);
@@ -275,11 +296,24 @@ img.second {
         width: 100%;
         height: calc(100px - 10px);
     }
-    main{
+
+    main {
         padding: 0;
     }
-    footer{
+
+    footer {
         font-size: calc(1em - 4px);
+    }
+
+    div.twop img {
+        display: none;
+    }
+
+    video {
+        width: calc(10cqi - 10px);
+        height: calc(8cqi - 10px);
+        min-height: 200px;
+        min-width: 200px;
     }
 
     h1 {
@@ -295,6 +329,8 @@ img.second {
 
     section div img {
         height: calc(100px - 10px);
+        min-height: 100px;
+        min-width: 100px;
     }
 
     section div p img.second {
@@ -328,7 +364,8 @@ img.second {
         padding: 20px;
         display: flow-root;
     }
-    .staffborder2{
+
+    .staffborder2 {
         display: block;
     }
 
@@ -348,13 +385,12 @@ img.second {
         grid-template-rows: none;
         padding: 20px 20px 20px 0px;
     }
-    section video{
-        width: 20cqi;
-        height: fit-content;
+
+    section video {
         float: left;
     }
-    
-    p.videodesc{
+
+    p.videodesc {
         float: left;
         position: absolute;
         inset-inline-start: 40px;
@@ -369,7 +405,7 @@ img.second {
         margin: 15px;
         inline-size: 10%;
     }
-    
+
     p.Staffp {
         font-size: 1em;
         margin: 200px 0px 0px 0px;
@@ -493,7 +529,8 @@ img.second {
         z-index: 1;
 
     }
-    form{
+
+    form {
         margin: 5px;
         padding: 5px;
         border-top: 1px solid var(--FullDark);
@@ -504,35 +541,40 @@ img.second {
         height: fit-content;
         Background: linear-gradient(#a5a5a5, #244953);
     }
-    div.Name{
+
+    div.Name {
         margin: 5px;
         align-items: left;
         width: fit-content;
         height: fit-content;
         border: 1px solid var(--FullDark);
     }
-     div.Email{
+
+    div.Email {
         margin: 5px;
         width: fit-content;
         height: fit-content;
         align-items: left;
         border: 1px solid var(--FullDark);
     }
-     div.Phone{
+
+    div.Phone {
         margin: 5px;
         width: fit-content;
         height: fit-content;
         align-items: left;
         border: 1px solid var(--FullDark);
     }
-     div.Visit{
+
+    div.Visit {
         margin: 5px;
         width: fit-content;
         height: fit-content;
         align-items: left;
         border: 1px solid var(--FullDark);
     }
-     fieldset{
+
+    fieldset {
         margin: 5px;
         padding: 2px;
         width: fit-content;
@@ -540,7 +582,8 @@ img.second {
         align-items: left;
         border: 1px solid var(--FullDark);
     }
-     div.UserMessage{
+
+    div.UserMessage {
         margin: 5px;
         width: fit-content;
         height: fit-content;
@@ -548,9 +591,17 @@ img.second {
         border: 1px solid var(--FullDark);
         text-align: start;
     }
-    #Services{
+
+    #Services {
         border: 5px solid #fff;
-        
+
     }
-    
+
+    section.video {
+        margin: 5px;
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        grid-template-rows: 1fr;
+    }
+
 }
